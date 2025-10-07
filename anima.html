@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="   href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"">
+</head>
+<style>
+  body{
+    /* background-image: radial-gradient(rgb(238, 95, 0) 50%,blue 50%); */
+  }
+  
+
+    .box{
+        width:200px;
+        height:200px;
+        border: 2px solid black;
+        background-color: brown;
+        animation-name: anime;
+        animation-duration:10s;
+        border-radius:50%;
+        position:absolute;
+        animation-iteration-count: infinite;
+        animation-direction:alternate;
+    }
+        .box:hover{
+            background-color:yellowgreen;
+        }
+
+
+
+    
+@keyframes anime{
+    0%{
+        background-color: rgb(255, 162, 0);
+        top:10px;
+        left:0px;
+    }
+   
+    10%{
+        background-color: red;
+        top:100px;
+        left:150px;
+    }
+    20%{
+        background-color: yellow;
+        top:200px;
+        left:190px;
+    }
+  30%{
+    background-color: blue;
+    top: 10px;
+    left:240px;
+  }
+  40%{
+    background-color: brown;
+    top: 300px;
+    left:290px;
+  }
+  50%{
+    background-color: chartreuse;
+    top:30px;
+    left:330px;
+  }
+  60%{
+    top:250px;
+    left:380px;
+  }
+  70%{
+    background-color: darkgreen;
+    top:40px;
+    left:420px;
+  }
+  80%{
+    background-color: darkorange;
+    top:220px;
+    left:460px;
+  }
+  90%{
+    background-color: black;
+    top:55px;
+    left:490px;
+  }
+  100%{
+    background-color: darkred;
+    top:190px;
+    left:530px;
+  }
+}
+
+}
+
+</style>
+<body>
+    <div class="box">
+
+    </div>
+   <h1 class="animate__backInLeft">heloo</h1>
+    <div class="box2">
+
+    </div>
+    
+</body>
+</html>

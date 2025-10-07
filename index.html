@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.box{
+    width: 200px;
+    height: 100px;
+    background-color: red;
+    animation-name: anime;
+    animation-duration: 7s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+}
+@keyframes anime{
+    0%{
+        background-color:yellow;
+        top: 30px;
+        left: 40px;
+        transform: rotate(180deg);
+        background-image: linear-gradient(blue,red,pink);
+        
+    }
+    40%{
+        background-color: purple;
+        margin-top:30%;
+        margin-left: 20%;
+        transform:rotate(200deg)
+    }
+    80%{
+        background-color: green;
+        margin-top: 7%;
+        margin-left: 10%;
+        transform: rotate(220deg);
+    }
+    100%{
+        background-image: linear-gradient(red,grey,purple,black);
+        margin-top: 10%;
+        margin-left: 20%;
+        transform: scale(1.5);
+    }
+    
+}
+
+</style>
+<body>
+    <div class="box">
+
+    </div>
+</body>
+</html>
